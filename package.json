@@ -1,0 +1,8 @@
+{
+  "name": "mini-issue-board",
+  "private": true,
+  "description": "1-hour AI coding interview starter. No build step.",
+  "scripts": {
+    "test": "node --test core.test.js ui.test.js"
+  }
+}
